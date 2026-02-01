@@ -1,0 +1,186 @@
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    font-family:  "Poppins", sans-serif;
+}
+.ss{
+  color: #ceaf7f !important;
+}
+
+.nav-link:hover {
+  transition: 0.5s;
+  color: #ceaf7f !important;
+}
+ 
+.css1 {
+    padding: 15px;
+}
+ 
+.navbar-brand {
+    color: white !important;
+    font-family:  "Libre Baskerville", sans-serif; 
+}
+
+.but1{
+    background-color: #ceaf7f;
+    color: white;
+    padding: 8px 26px;
+    border: none;
+    border-radius: 20px;
+}
+
+.but1:hover {
+  transition: 0.5s;
+  background-color: #ceae7fb3;
+}
+
+
+
+.dropdown  {
+  position: relative;
+  display: inline-block;
+
+}
+
+.dropdown-content:hover {
+    transition: 2s;
+    transform: 2s;
+
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: black;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  padding: 12px 16px;
+  z-index: 1;
+  color: white;
+}
+ 
+
+.dropdown:hover .dropdown-content {
+  display: block;
+  transition: 2s;
+  transform: 2s;
+}
+
+
+.but2 {
+  padding: 7px 20px;
+  border: none;
+  border-radius: 20px;
+  color: #d29842;
+  background-color: #e0d2be;
+  color: white;
+}
+
+.h11 {
+   font-family:  "Libre Baskerville", sans-serif; 
+   font-size: 55px;
+   color: white;
+   margin-top: 30px;
+}
+
+.div2 {
+  margin-left: 100px;
+  margin-top: 75px;
+  margin-right: 100px;
+}
+
+.div1 {
+  color: white;
+}
+
+.but3 {
+  color: white;
+  background-color: #ceaf7f;
+  border-radius: 5px;
+  padding: 14px 40px;
+  border: none;
+  margin-top: 50px;
+  transition: 1s;
+  transform: 1s;
+  margin-top: 30px;
+}
+
+.but3:hover {
+  padding-top: 15px;
+  background-color: #ceae7fb3;
+  transform: translateY(-8px);
+  transition: transform 0.3s ease ;
+}
+
+.but4 {
+  color: white;
+  background-color: transparent;
+  border-radius: 5px ;
+  padding: 14px 60px;
+  border: 1px  white solid;
+  margin-left: 20px;
+  
+}
+
+.but4:hover {
+   transform: translateY(-8px);
+  transition: transform 0.3s ease ;
+  color: #ceae7fb3;
+  border-color: #ceae7fb3;
+}
+
+
+.i {
+  color: white;
+  font-size: 25px;
+  margin-left: 15px;
+
+}
+
+.i:hover {
+  transform: translateY(-4px);
+  transition: transform 0.3s ease ;
+  color: #ceaf7f;
+}
+
+.tyu {
+  color: #ceaf7f;
+}
+
+
+.div3 {
+  color: white;
+ 
+}
+
+.p1 {
+  font-style: italic;
+  transform: skewX(-15deg);
+}
+
+.hidden-page {
+  opacity: 0;
+  transition: opacity 1s ease;
+  background-size: cover;
+  background-color: black;
+}
+.visible-page {
+  opacity: 1;
+}
+
+.typ  {
+  color: #f4f7fa;
+  font-size: 20px;
+  font-family:  "Libre Baskerville", sans-serif; 
+  margin: 0px 0px 12px;
+}
+
+.samir{
+    transition: top 6s;
+}
+
+ 
+.samir:hover{
+  margin-top: -20px; 
+  transition: 1s;
+}

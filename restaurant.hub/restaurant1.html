@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NiceRestaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css"rel="stylesheet"crossorigin="anonymous"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"rel="stylesheet"/>
+
+
+  <style>
+    body {
+      background-color: #121212;
+      color: #e0e0e0;
+      font-family: 'Helvetica Neue', sans-serif;
+      margin: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #1e1e1e;
+      padding: 1rem 3rem;
+    }
+    .navbar-brand {
+      color: #ceaf7f !important;
+      font-weight: bold;
+      font-size: 1.8rem;
+    }
+    .navbar-nav .nav-link {
+      color: #e0d7b7;
+      margin-right: 1.5rem;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-item.active .nav-link {
+      color: #ceaf7f;
+    }
+    .navbar-toggler {
+      border-color: #ceaf7f;
+    }
+    .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23ceaf7f' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    }
+
+    /* Hero section */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 3rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .hero-left {
+      flex: 1 1 400px;
+      padding-right: 2rem;
+    }
+    .hero-left h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: #ceaf7f;
+    }
+    .hero-left p {
+      margin-bottom: 2rem;
+      line-height: 1.5;
+      color: #ddd;
+    }
+    .hero-left button {
+      background-color: #ceaf7f;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      margin-right: 1rem;
+      border-radius: 5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      color: #121212;
+    }
+    .hero-left button:hover {
+      background-color: #b59460;
+      color: white;
+    }
+
+    .hero-right {
+      flex: 1 1 500px;
+      max-width: 500px;
+    }
+    .hero-right img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(206, 175, 127, 0.5);
+    }
+
+    /* Features section */
+    .features {
+      background-color: #1e1e1e;
+      padding: 3rem 2rem;
+      max-width: 1200px;
+      margin: 3rem auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 2rem;
+      color: #ddd;
+    }
+    .feature {
+      flex: 1 1 250px;
+      background: #292929;
+      border-radius: 10px;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 0 15px rgba(206, 175, 127, 0.3);
+      transition: transform 0.3s ease;
+    }
+    .feature:hover {
+      transform: translateY(-10px);
+    }
+    .feature i {
+      color: #ceaf7f;
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .feature h4 {
+      margin-bottom: 1rem;
+      font-weight: 600;
+      color: #ceaf7f;
+    }
+    .feature p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #1e1e1e;
+      color: #ceaf7f;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+      }
+      .hero-left,
+      .hero-right {
+        max-width: 100%;
+        padding-right: 0;
+      }
+      .features {
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+    }
+  </style>
+
+  
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg">
+    <a class="navbar-brand" href="#">NiceRestaurant</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-toggle="collapse"
+      data-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="start_up.html">Book a Table</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Chefs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Events</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Savor the Moment,<br />One Bite at a Time</h1>
+      <p>
+        Discover a journey of flavors at our exquisite restaurant. Immerse
+        yourself in a delightful dining experience crafted with passion and
+        precision.
+      </p>
+      <a href="start_up.html"><button>Book a Table</button></a>
+      <button>Explore Our Menu</button>
+    </div>
+    <div class="hero-right">
+      <img
+        src="https://bootstrapmade.com/content/demo/NiceRestaurant/assets/img/restaurant/misc-square-1.webp"
+        alt="Delicious food"
+      />
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="feature">
+      <i class="fa-solid fa-award"></i>
+      <h4>Award Winning</h4>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
+        varius enim in eros.
+      </p>
+    </div>
+    <div class="feature">
+      <i class="fa-solid fa-egg"></i>
+      <h4>Fresh Ingredients</h4>
+      <p>
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+        dolore eu fugiat nulla.
+      </p>
+    </div>
+    <div class="feature">
+      <i class="fa-solid fa-users"></i>
+      <h4>Expert Team</h4>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
+        varius enim in eros.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 NiceRestaurant. All rights reserved.
+  </footer>
+</body>
+</html>

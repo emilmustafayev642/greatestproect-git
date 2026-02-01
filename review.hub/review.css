@@ -1,0 +1,111 @@
+.hov:hover {
+    border-bottom: 1px solid red;
+    padding-bottom: 50px;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: space-between; /* Равномерное распределение */
+  align-items: center;
+  gap: 40px; /* (дополнительно) расстояние между элементами */
+  padding: 180px;
+  margin-top: -150px;
+}
+
+.logo-container img {
+  max-height: 50px; /* или подходящий размер */
+  opacity: 0.3; /* для эффекта как на скрине */
+  filter: grayscale(100%);
+  transition: 0.3s;
+}
+
+.logo-container img:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
+
+.aaa {
+  color: #ffffff;
+  background: none;
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 10px 25px; 
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.aaa :hover {
+  background-color: #fb454c;
+  transform: 1s !important;
+  border: none;
+  color: #ffffff;
+}
+
+.aab {
+  color: #ffffff;
+  background-color:#fb454c;
+  padding: 10px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin-left: 20px; 
+}
+
+
+.buttonn {
+  margin-top: 40px;
+  margin-left: 130px;
+  padding: 20px 75px;
+  background-color: #fb454c;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: x-large;
+
+}
+
+.iconlar {
+  display: flex; 
+  color: #ffffff;
+  font-size: 40px;
+  gap: 44px;
+  margin-top: 180px;
+  margin-left: 130px;
+}
+
+
+.custom-shadow {
+  box-shadow: -5px 2px 10px rgba(200, 200, 200, 0.15), 5px 2px 10px rgba(200, 200, 200, 0.15), 0 5px 10px rgba(200, 200, 200, 0.15);
+  border: none;
+}
+
+.like {
+  color: #0077ED;
+  background-color: white;
+  padding: 10px 23px;
+  border: 1.5px solid #0077ED;
+  border-radius: 25px;
+  margin-top: 15px;
+  font-size: 50;
+  font-weight: 500;
+}
+
+.like:hover {
+  background-color: #0077ED;
+  color: white;
+  border: none;
+}
+
+.das {
+  background: #D9F2FF;
+  height: 430px;
+  margin-top: 125px; 
+  border-radius: 15px;
+  width: 84%;
+  margin: 0 auto; 
+  
+}
+.row {
+  --bs-gutter-x: 0; /* убирает горизонтальные отступы между колонками */
+  margin-left: 0;
+  margin-right: 0;
+}
